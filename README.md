@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name : HAYAS T I** | | **Reg.No : 26018713** | |
+| **Name : ** | | *HAYAS T I*Reg.No : 26018713** | |
 |---|---|---|---|
-| **Date : 18/11/2026** | | **Batch / Section : 19EE305** | |
+| **Date : 22/11/2026** | | **Batch / Section : 19EE305** | |
 
 ---
 
